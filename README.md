@@ -35,5 +35,5 @@ FastAPI is - Added APIs from the console application - Used FastAPI & Uvicorn - 
 
 ## How to Run the Project (Day 3)
 
--cd intern_activity_tracker_day3
--python -m uvicorn main:app --reload
+-1) cd intern_activity_tracker_day3
+-2)  python -m uvicorn main:app --reload
