@@ -7,6 +7,13 @@ __pycache__/
 venv/
 env/
 ENV/
+.venv/
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+!.env.example
 
 # IDE
 .vscode/
@@ -17,3 +24,6 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
